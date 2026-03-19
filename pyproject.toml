@@ -116,9 +116,6 @@ disallow_incomplete_defs = true
 
 [[tool.mypy.overrides]]
 module = [
-    "torch.*",
-    "torchvision.*",
-    "timm.*",
     "numpy.*",
     "PIL.*",
     "tqdm.*",
